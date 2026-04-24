@@ -9,7 +9,7 @@ Para poder acceder al reporte, por favor ingrese a la siguiente URL:
 [Reporte de Hallazgos](https://www.notion.so/34b50251227a80b0ade5d2a6579e94ba?v=34b50251227a803782c9000c43a9ac76)
 
 ## 2. ESTRATEGIA DE PRUEBA 
-Se prioriza la validación del flujo de autenticación, debido a que este es el punto de entrada al sistema y, en caso de ocurrirse cualquier limitación funcional o falla, impide el acceso al resto de los módulos.
+Se prioriza la validación del flujo de autenticación, debido a que este es el punto de entrada al sistema y, en caso de ocurrir cualquier falla, impide el acceso al resto de los módulos.
 
 Como segundo nivel de prioridad se válida el módulo de procesos, enfocándose en funcionalidades críticas como el listado de procesos, aplicación de filtros, apertura de detalles de los procesos, apertura de detalles de los participantes y consistencia en el estado visible del flujo de pruebas.
 

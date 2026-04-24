@@ -49,27 +49,31 @@ En caso de presentar error durante el proceso de clonación del repo, ingrese al
 <img width="765" height="472" alt="image" src="https://github.com/user-attachments/assets/b25e027e-5fbd-4d7e-8bab-6638b25cb1b9" />
 
 #### - NOTA:
-Para la instalación de las dependencias, es importante recordar que se debe tener instalado Node js.), remitirse a la siguiente URL para realizar la instalación: [https://nodejs.org/es/download](https://nodejs.org/es/download)
+Para la instalación de las dependencias, es importante recordar que se debe tener instalado Node js., remitirse a la siguiente URL para realizar la instalación: [https://nodejs.org/es/download](https://nodejs.org/es/download)
+
  3.5. Instalar playwright
 `npx playwright install`
 <img width="791" height="202" alt="image" src="https://github.com/user-attachments/assets/817a0d26-9a73-4209-8158-346b13db6cfd" />
+
  3.6. Ejecución de pruebas
+ 
  3.6.1. Abrir folder donde se guardó el repositorio clonado en visual Studio Code, para poder visualizar el código.
  <img width="951" height="601" alt="image" src="https://github.com/user-attachments/assets/855d6d1b-5529-445e-a84c-337382552384" />
  <img width="1762" height="813" alt="image" src="https://github.com/user-attachments/assets/adff7abf-7e11-415c-97aa-25f399cbfae6" />
 
  #### OPCIÓN 1: PRUEBA CON COMANDOS
- 3.6.1. Escriba el siguiente comando para ejecutar prueba smoke de login exitoso.
+ 
+ 3.6.2. Escriba el siguiente comando para ejecutar prueba smoke de login exitoso.
  
     npx playwright test tests/loginCorrectCredentials.spec.js --headed
 <img width="1087" height="635" alt="image" src="https://github.com/user-attachments/assets/13700892-5cf6-4725-ad80-30f0c8881da6" />
 
-3.6.2. Escriba el siguiente comando para ejecutar prueba funcional de procesos.
+3.6.3. Escriba el siguiente comando para ejecutar prueba funcional de procesos.
 
     npx playwright test tests/FlowProcess.spec.js --headed
 <img width="1138" height="666" alt="image" src="https://github.com/user-attachments/assets/43298bf1-793f-47bd-8d3e-562804ab475e" />
 
-3.6.3. **OPCIONAL:** Escriba el siguiente comando para ejecutar prueba de exportación de excel.
+3.6.4. **OPCIONAL:** Escriba el siguiente comando para ejecutar prueba de exportación de excel.
 
     npx playwright test tests/downloadExcelDocument.spec.js --headed 
 <img width="1157" height="212" alt="image" src="https://github.com/user-attachments/assets/4983f915-fd17-48ee-8e00-25c5e0a0d7e9" />
@@ -78,5 +82,6 @@ Para la instalación de las dependencias, es importante recordar que se debe ten
  con "--headed", puede visualizar como se ejecuta el proceso de prueba automatizada en el navegador.
 
 #### OPCIÓN 2: PRUEBA CON EXTENSIÓN VS CODE
- 3.6.4. Se recomienda seguir los pasos definidos en la página oficial de Playwright Test for VSCode, para poder instalar y usar extensión en visual studio code. Visite el siguiente link [Playwright Test for VSCode](https://playwright.dev/docs/getting-started-vscode).
+
+ 3.6.5. Se recomienda seguir los pasos definidos en la página oficial de Playwright Test for VSCode, para poder instalar y usar extensión en visual studio code. Visite el siguiente link [Playwright Test for VSCode](https://playwright.dev/docs/getting-started-vscode).
  

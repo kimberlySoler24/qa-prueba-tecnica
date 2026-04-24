@@ -29,6 +29,7 @@ Se adiciona la prueba de descarga de Excel relacionada con el botón de "Exporta
 
 ## Instalación y ejecución.
 Seguir los pasos descritos para poder ejecutar las pruebas automatizadas realizadas:
+
 3.1. abra la consola de comandos desde el menú de windows escribiendo cmd.
 <img width="1053" height="847" alt="image" src="https://github.com/user-attachments/assets/f44e4513-43ce-4a69-9557-06f6789e31d0" />
 <img width="1133" height="647" alt="image" src="https://github.com/user-attachments/assets/e04d9987-cd88-4855-b788-62456cb64d20" />
@@ -37,8 +38,8 @@ Seguir los pasos descritos para poder ejecutar las pruebas automatizadas realiza
  <img width="1162" height="691" alt="image" src="https://github.com/user-attachments/assets/4b673244-9020-460f-b807-bfdc34106aff" />
 
  3.3. Clonar el repositorio
-    git clone https://github.com/kimberlySoler24/qa-prueba-tecnica.git
-   <img width="798" height="325" alt="image" src="https://github.com/user-attachments/assets/bc76f800-1c71-4900-bc1e-76d749240f1d" />
+  `git clone https://github.com/kimberlySoler24/qa-prueba-tecnica.git`
+  <img width="798" height="325" alt="image" src="https://github.com/user-attachments/assets/bc76f800-1c71-4900-bc1e-76d749240f1d" />
 
 #### NOTA:
 En caso de presentar error durante el proceso de clonación del repo, ingrese al siguiente link: [https://github.com/kimberlySoler24/qa-prueba-tecnica#](https://github.com/kimberlySoler24/qa-prueba-tecnica#) y descargue el proyecto como Zip.
@@ -55,7 +56,7 @@ Para la instalación de las dependencias, es importante recordar que se debe ten
  3.6. Ejecución de pruebas
  3.6.1. Abrir folder donde se guardó el repositorio clonado en visual Studio Code, para poder visualizar el código.
  <img width="951" height="601" alt="image" src="https://github.com/user-attachments/assets/855d6d1b-5529-445e-a84c-337382552384" />
-<img width="1762" height="813" alt="image" src="https://github.com/user-attachments/assets/adff7abf-7e11-415c-97aa-25f399cbfae6" />
+ <img width="1762" height="813" alt="image" src="https://github.com/user-attachments/assets/adff7abf-7e11-415c-97aa-25f399cbfae6" />
 
  #### OPCIÓN 1: PRUEBA CON COMANDOS
  3.6.1. Escriba el siguiente comando para ejecutar prueba smoke de login exitoso.
@@ -72,7 +73,6 @@ Para la instalación de las dependencias, es importante recordar que se debe ten
 
     npx playwright test tests/downloadExcelDocument.spec.js --headed 
 <img width="1157" height="212" alt="image" src="https://github.com/user-attachments/assets/4983f915-fd17-48ee-8e00-25c5e0a0d7e9" />
-
 
 #### NOTA: 
  con "--headed", puede visualizar como se ejecuta el proceso de prueba automatizada en el navegador.
